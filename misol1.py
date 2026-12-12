@@ -1,0 +1,5 @@
+x=int(input("x :"))
+y=int (input("y :"))
+nuqta=(x,y)
+print("masofa",(x**2+y**2)**0.5)
+print(f"nuqta: {x} , {y}")
